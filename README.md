@@ -265,10 +265,6 @@ O desenvolvimento pode ser dividido entre os integrantes do grupo. Para evitar q
 
 8. **Integre à `main` somente após a aprovação.** Depois da revisão e das verificações, um responsável pelo repositório poderá concluir o merge do Pull Request. Após a integração, todos devem atualizar suas cópias locais com `git switch main` e `git pull origin main`.
 
-### Exemplo de divisão entre integrantes
-
-A divisão deve seguir as tarefas combinadas pelo grupo e o estado atual do projeto. Uma pessoa pode ficar responsável por revisar uma classe, enquanto outra implementa uma funcionalidade ou atualiza a documentação. Evitem que duas pessoas editem simultaneamente o mesmo trecho sem combinar previamente.
-
 ### Cuidados importantes
 
 - Não façam alterações diretamente na branch `main`.
@@ -279,22 +275,6 @@ A divisão deve seguir as tarefas combinadas pelo grupo e o estado atual do proj
 - Se aparecer um conflito, não apaguem mudanças para resolvê-lo às pressas: comparem as versões e combinem a solução com os integrantes envolvidos.
 
 > **Importante:** as classes que já estão na `main` devem ser tratadas como a versão de referência. Se a tarefa for corrigir ou melhorar uma dessas classes, comecem pela versão atual do GitHub, preservando as alterações que já foram integradas.
-
-## 🚧 Próximos passos sugeridos
-
-- [ ] Completar e revisar as classes previstas no enunciado.
-- [ ] Implementar validações e tratamento de exceções.
-- [ ] Criar testes manuais para cenários válidos e inválidos.
-- [ ] Atualizar o README quando cada funcionalidade for concluída.
-- [ ] Registrar instruções de compilação e execução específicas da versão final.
-
-## 🎓 Contexto acadêmico
-
-**Instituição:** Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)  
-**Campus:** Afogados da Ingazeira  
-**Curso:** Licenciatura em Computação  
-**Componente curricular:** Linguagem de Programação Orientada a Objetos (LPOO)  
-**Período:** 2026.2
 
 ---
 
