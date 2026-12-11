@@ -1,4 +1,4 @@
-/** Representa uma oportunidade acadêmica oferecida por um professor. */
+
 public abstract class Oportunidade implements Resumivel {
 
     private String titulo;
