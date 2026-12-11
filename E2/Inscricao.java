@@ -1,6 +1,3 @@
-/**
- * Representa a inscrição de um estudante em uma oportunidade.
- */
 public class Inscricao {
 
     private Estudante estudante;
