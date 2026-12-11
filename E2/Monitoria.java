@@ -7,8 +7,7 @@ public class Monitoria extends Oportunidade {
         this.disciplina = disciplina;
     }
 
-    // Construtor sobrecarregado: quando as vagas não são informadas,
-    // a oportunidade começa com 1 vaga.
+    
     public Monitoria(String titulo, Professor responsavel, String disciplina) {
         this(titulo, 1, responsavel, disciplina);
     }
